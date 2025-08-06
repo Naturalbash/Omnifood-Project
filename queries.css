@@ -1,0 +1,41 @@
+@media screen and (max-width: 1250px) {
+
+    .nav-links .links a {
+        font-size: 16px;
+        
+    }
+
+    .btn-gen {
+        font-size: 16px;
+        padding: 12px 24px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text > p {
+        font-size: 20px;
+    }
+
+    .hero-img {
+        width: 550px;
+    }
+
+    .techchrunch {
+        width: 150px;
+    }
+
+    .the-new-york-times {
+        width: 180px;
+    }
+
+    .forbes {
+        width:80px;
+    }
+
+    .usa {
+        width: 150px;
+    }
+    
+}
